@@ -1,0 +1,3 @@
+C:/Users/ferim/CLionProjects/game/build/CMakeFiles/Project.dir
+C:/Users/ferim/CLionProjects/game/build/CMakeFiles/edit_cache.dir
+C:/Users/ferim/CLionProjects/game/build/CMakeFiles/rebuild_cache.dir

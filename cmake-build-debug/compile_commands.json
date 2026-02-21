@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\gcc.exe -IC:/raylib/include -g -std=gnu17 -o CMakeFiles\\Project.dir\\main.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\main.c",
+  "file": "C:\\Users\\ferim\\CLionProjects\\game\\main.c"
+}
+]

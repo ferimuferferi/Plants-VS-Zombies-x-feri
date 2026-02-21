@@ -1,0 +1,56 @@
+[
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\main.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\main.c",
+  "file": "C:/Users/ferim/CLionProjects/game/main.c",
+  "output": "CMakeFiles/Project.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\ui.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\ui.c",
+  "file": "C:/Users/ferim/CLionProjects/game/ui.c",
+  "output": "CMakeFiles/Project.dir/ui.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\sun.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\sun.c",
+  "file": "C:/Users/ferim/CLionProjects/game/sun.c",
+  "output": "CMakeFiles/Project.dir/sun.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\plants.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\plants.c",
+  "file": "C:/Users/ferim/CLionProjects/game/plants.c",
+  "output": "CMakeFiles/Project.dir/plants.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\zombie.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\zombie.c",
+  "file": "C:/Users/ferim/CLionProjects/game/zombie.c",
+  "output": "CMakeFiles/Project.dir/zombie.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\lawnmower.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\lawnmower.c",
+  "file": "C:/Users/ferim/CLionProjects/game/lawnmower.c",
+  "output": "CMakeFiles/Project.dir/lawnmower.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\shop.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\shop.c",
+  "file": "C:/Users/ferim/CLionProjects/game/shop.c",
+  "output": "CMakeFiles/Project.dir/shop.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\coins.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\coins.c",
+  "file": "C:/Users/ferim/CLionProjects/game/coins.c",
+  "output": "CMakeFiles/Project.dir/coins.c.obj"
+},
+{
+  "directory": "C:/Users/ferim/CLionProjects/game/build",
+  "command": "C:\\gcc\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r3\\mingw64\\bin\\gcc.exe  @CMakeFiles/Project.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\Project.dir\\music.c.obj -c C:\\Users\\ferim\\CLionProjects\\game\\music.c",
+  "file": "C:/Users/ferim/CLionProjects/game/music.c",
+  "output": "CMakeFiles/Project.dir/music.c.obj"
+}
+]

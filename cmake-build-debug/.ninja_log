@@ -1,0 +1,23 @@
+# ninja log v6
+11	576	7927586247495436	CMakeFiles/Project.dir/main.c.obj	b6e8598c8912eb08
+586	950	7927586253243735	Project.exe	55ae551490dc7529
+44	527	7927586247825378	CMakeFiles/Project.dir/zombie.c.obj	447d43a65f4db87c
+23	572	7927586247625410	CMakeFiles/Project.dir/ui.c.obj	9ffe625e7e560081
+50	322	7927545433204849	CMakeFiles/Project.dir/sun.c.obj	4f7408fcd595222f
+52	586	7927586247905410	CMakeFiles/Project.dir/lawnmower.c.obj	bff06043b5ebb06d
+40	146	7926460805403045	CMakeFiles/Project.dir/menu.c.obj	4e076a8d01b437a2
+34	560	7927586247725455	CMakeFiles/Project.dir/plants.c.obj	e9bfb48c6f106a89
+106	680	7926364315042855	CMakeFiles/Project.dir/persistence.c.obj	9551deac775fda34
+323	508	7927545435922524	CMakeFiles/Project.dir/shop.c.obj	92e9d7c08e0f4fd6
+69	304	7926359732056987	CMakeFiles/Project.dir/game_manager.c.obj	61d3c1419d863b4c
+355	499	7927545436248830	CMakeFiles/Project.dir/coins.c.obj	5dbbba95782fb9d3
+363	520	7927545436332391	CMakeFiles/Project.dir/music.c.obj	781f302e8b2cddee
+8	300	7928758814519381	CMakeFiles/Project.dir/main.c.obj	b6e8598c8912eb08
+301	816	7928758817439790	Project.exe	55ae551490dc7529
+11	236	7928761714701562	CMakeFiles/Project.dir/main.c.obj	b6e8598c8912eb08
+237	984	7928761716965537	Project.exe	55ae551490dc7529
+31	339	7928766496372401	CMakeFiles/Project.dir/main.c.obj	b6e8598c8912eb08
+347	864	7928766499541597	Project.exe	55ae551490dc7529
+24	239	7928767324700387	CMakeFiles/Project.dir/main.c.obj	b6e8598c8912eb08
+23	234	7928768463745566	CMakeFiles/Project.dir/main.c.obj	b6e8598c8912eb08
+235	794	7928768465868377	Project.exe	55ae551490dc7529
